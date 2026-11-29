@@ -16,11 +16,11 @@
    "status": "complete"
   },
   "us100": {
-   "nextMonth": "2026-07-01",
+   "nextMonth": "2026-11-01",
    "noDataMonths": [],
    "requestedAt": 1794759810,
    "startMonth": "2020-01-01",
-   "status": "pending"
+   "status": "complete"
   }
  },
  "live": {
@@ -32,24 +32,24 @@
  },
  "partial": {
   "btcusd/btcusd_2026_11.json": {
-   "through": 1795858680,
-   "updatedAt": 1795858708
+   "through": 1795945140,
+   "updatedAt": 1795945219
   },
   "ethusd/ethusd_2026_11.json": {
-   "through": 1795858680,
-   "updatedAt": 1795858708
+   "through": 1795945200,
+   "updatedAt": 1795945219
   },
   "eurusd/eurusd_2026_11.json": {
    "through": 1795814940,
-   "updatedAt": 1795858708
+   "updatedAt": 1795945219
   },
   "gbpusd/gbpusd_2026_11.json": {
    "through": 1795814940,
-   "updatedAt": 1795858708
+   "updatedAt": 1795945219
   },
   "us100/us100_2026_11.json": {
    "through": 1795803240,
-   "updatedAt": 1795858708
+   "updatedAt": 1795945219
   }
  },
  "unknown": {}
