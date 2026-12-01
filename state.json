@@ -26,7 +26,7 @@
  "live": {
   "btcusd": 1794732390,
   "ethusd": 1794759810,
-  "eurusd": 1796136668,
+  "eurusd": 1796136838,
   "gbpusd": 1794759810,
   "us100": 1794759810
  },
@@ -44,8 +44,8 @@
    "updatedAt": 1796035799
   },
   "eurusd/eurusd_2026_12.json": {
-   "through": 1796136600,
-   "updatedAt": 1796136668
+   "through": 1796136720,
+   "updatedAt": 1796136838
   },
   "gbpusd/gbpusd_2026_11.json": {
    "through": 1796035740,
