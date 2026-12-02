@@ -32,24 +32,24 @@
  },
  "partial": {
   "btcusd/btcusd_2026_12.json": {
-   "through": 1796149260,
-   "updatedAt": 1796149317
+   "through": 1796254560,
+   "updatedAt": 1796254604
   },
   "ethusd/ethusd_2026_12.json": {
-   "through": 1796149260,
-   "updatedAt": 1796149317
+   "through": 1796254560,
+   "updatedAt": 1796254604
   },
   "eurusd/eurusd_2026_12.json": {
-   "through": 1796149260,
-   "updatedAt": 1796149317
+   "through": 1796254560,
+   "updatedAt": 1796254604
   },
   "gbpusd/gbpusd_2026_12.json": {
-   "through": 1796149260,
-   "updatedAt": 1796149317
+   "through": 1796254560,
+   "updatedAt": 1796254604
   },
   "us100/us100_2026_12.json": {
-   "through": 1796149260,
-   "updatedAt": 1796149317
+   "through": 1796254560,
+   "updatedAt": 1796254604
   }
  },
  "unknown": {}
