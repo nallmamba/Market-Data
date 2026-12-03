@@ -1,5 +1,206 @@
 {
- "audit": {},
+ "audit": {
+  "audusd/audusd_2000_06.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "8bfda4dbd319"
+  },
+  "audusd/audusd_2000_07.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "a610ae2ff315"
+  },
+  "audusd/audusd_2000_08.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "bf7f0ebd5a3a"
+  },
+  "audusd/audusd_2000_09.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "7197f3c4c825"
+  },
+  "audusd/audusd_2000_10.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "b4bd8f17881e"
+  },
+  "audusd/audusd_2000_11.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "5175b32dbc57"
+  },
+  "audusd/audusd_2000_12.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "aae1d3acb23f"
+  },
+  "audusd/audusd_2001_02.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "cd815039e795"
+  },
+  "audusd/audusd_2001_03.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "99f5c34bd6d4"
+  },
+  "audusd/audusd_2001_04.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "f681ff5402b8"
+  },
+  "audusd/audusd_2001_05.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "f41a74e42326"
+  },
+  "audusd/audusd_2001_06.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "7b98fbf8a9ad"
+  },
+  "audusd/audusd_2001_07.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "ba255cd836b1"
+  },
+  "audusd/audusd_2001_09.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "1aabf30484cf"
+  },
+  "audusd/audusd_2001_11.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "7a2413be4346"
+  },
+  "audusd/audusd_2001_12.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "ad5c4c4a3447"
+  },
+  "audusd/audusd_2002_01.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "bbd20624546b"
+  },
+  "audusd/audusd_2002_02.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "0de3331bf2ff"
+  },
+  "audusd/audusd_2002_05.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "1e50704b04aa"
+  },
+  "audusd/audusd_2002_07.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "1d2180c6297c"
+  },
+  "audusd/audusd_2002_08.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "8bbb2765c08b"
+  },
+  "audusd/audusd_2002_09.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "f9dec715a115"
+  },
+  "audusd/audusd_2002_11.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "0b88cc0ab755"
+  },
+  "audusd/audusd_2003_02.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "29b13625c173"
+  },
+  "audusd/audusd_2003_05.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "ec7b01e614c8"
+  },
+  "audusd/audusd_2003_09.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "2385537c29aa"
+  },
+  "audusd/audusd_2003_11.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "24e03005b83c"
+  },
+  "audusd/audusd_2004_02.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "18c53c3fea59"
+  },
+  "audusd/audusd_2004_05.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "aef01032692d"
+  },
+  "audusd/audusd_2004_07.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "e4817f3de07e"
+  },
+  "audusd/audusd_2004_08.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "093a105e34c7"
+  },
+  "audusd/audusd_2004_09.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "fe073f2dcd96"
+  },
+  "audusd/audusd_2004_11.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "d7d72e8b0add"
+  },
+  "audusd/audusd_2004_12.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "84ac96d4e1c2"
+  },
+  "audusd/audusd_2005_01.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "0fac6501be83"
+  },
+  "audusd/audusd_2005_02.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "f6da0d6e89f6"
+  },
+  "audusd/audusd_2005_03.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "ce0748db27e0"
+  },
+  "audusd/audusd_2005_05.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "49916b6b217b"
+  },
+  "audusd/audusd_2005_06.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "2409909c5826"
+  },
+  "audusd/audusd_2005_07.json": {
+   "checkedAt": 1796269230,
+   "repulled": true,
+   "sig": "74bfa667719b"
+  }
+ },
  "backfills": {
   "ethusd": {
    "nextMonth": "2026-11-01",
@@ -32,24 +233,24 @@
  },
  "partial": {
   "btcusd/btcusd_2026_12.json": {
-   "through": 1796254560,
-   "updatedAt": 1796254604
+   "through": 1796269140,
+   "updatedAt": 1796269230
   },
   "ethusd/ethusd_2026_12.json": {
-   "through": 1796254560,
-   "updatedAt": 1796254604
+   "through": 1796269140,
+   "updatedAt": 1796269230
   },
   "eurusd/eurusd_2026_12.json": {
-   "through": 1796254560,
-   "updatedAt": 1796254604
+   "through": 1796269140,
+   "updatedAt": 1796269230
   },
   "gbpusd/gbpusd_2026_12.json": {
-   "through": 1796254560,
-   "updatedAt": 1796254604
+   "through": 1796269140,
+   "updatedAt": 1796269230
   },
   "us100/us100_2026_12.json": {
-   "through": 1796254560,
-   "updatedAt": 1796254604
+   "through": 1796269140,
+   "updatedAt": 1796269230
   }
  },
  "unknown": {}
