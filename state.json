@@ -227,9 +227,9 @@
  "live": {
   "btcusd": 1794732390,
   "ethusd": 1794759810,
-  "eurusd": 1797108378,
-  "gbpusd": 1797267844,
-  "us100": 1797108378
+  "eurusd": 1797447246,
+  "gbpusd": 1797447246,
+  "us100": 1797447246
  },
  "partial": {
   "btcusd/btcusd_2026_12.json": {
@@ -241,16 +241,16 @@
    "updatedAt": 1797426019
   },
   "eurusd/eurusd_2026_12.json": {
-   "through": 1797425940,
-   "updatedAt": 1797426019
+   "through": 1797447180,
+   "updatedAt": 1797447246
   },
   "gbpusd/gbpusd_2026_12.json": {
-   "through": 1797425940,
-   "updatedAt": 1797426019
+   "through": 1797447180,
+   "updatedAt": 1797447246
   },
   "us100/us100_2026_12.json": {
-   "through": 1797425940,
-   "updatedAt": 1797426019
+   "through": 1797447180,
+   "updatedAt": 1797447246
   }
  },
  "unknown": {}
