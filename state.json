@@ -199,6 +199,206 @@
    "checkedAt": 1796269230,
    "repulled": true,
    "sig": "74bfa667719b"
+  },
+  "audusd/audusd_2005_09.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": "039dc5dbe6f5"
+  },
+  "audusd/audusd_2005_11.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": "624b84b2c2f2"
+  },
+  "audusd/audusd_2007_08.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": "751802d39513"
+  },
+  "audusd/audusd_2020_11.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "audusd/audusd_2021_05.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "audusd/audusd_2023_02.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "audusd/audusd_2023_03.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "audusd/audusd_2023_04.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "audusd/audusd_2023_05.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "audusd/audusd_2023_06.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "audusd/audusd_2023_07.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "audusd/audusd_2024_10.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "audusd/audusd_2026_05.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "btcusd/btcusd_2017_05.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": "bfc62bad16be"
+  },
+  "btcusd/btcusd_2017_06.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": "d19541b12d22"
+  },
+  "btcusd/btcusd_2017_07.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "btcusd/btcusd_2017_08.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": "084ca6060d3c"
+  },
+  "btcusd/btcusd_2017_09.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": "5f887b796f7c"
+  },
+  "btcusd/btcusd_2017_11.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "btcusd/btcusd_2018_03.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "btcusd/btcusd_2019_05.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": "eff1c1fc1619"
+  },
+  "btcusd/btcusd_2019_08.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "btcusd/btcusd_2019_09.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "btcusd/btcusd_2020_12.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "btcusd/btcusd_2021_12.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "btcusd/btcusd_2022_05.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "btcusd/btcusd_2023_01.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "btcusd/btcusd_2023_02.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "btcusd/btcusd_2023_04.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "btcusd/btcusd_2023_05.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "btcusd/btcusd_2023_09.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "btcusd/btcusd_2023_12.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "btcusd/btcusd_2024_02.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "btcusd/btcusd_2024_04.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "btcusd/btcusd_2024_07.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "btcusd/btcusd_2024_08.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "btcusd/btcusd_2024_09.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": "41de9916746f"
+  },
+  "btcusd/btcusd_2024_10.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "btcusd/btcusd_2024_12.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
+  },
+  "btcusd/btcusd_2025_01.json": {
+   "checkedAt": 1798888779,
+   "repulled": true,
+   "sig": ""
   }
  },
  "backfills": {
